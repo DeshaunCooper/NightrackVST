@@ -1,0 +1,30 @@
+1 44100 After Hours FET 9.19258 optical 4.15426 peak 0.143654
+1 44100 Front Row FET 11.1171 optical 0.941696 peak 0.137793
+1 44100 Dry Booth FET 6.17722 optical 2.04394 peak 0.222539
+1 48000 After Hours FET 9.19238 optical 4.15422 peak 0.14366
+1 48000 Front Row FET 11.1169 optical 0.941731 peak 0.137799
+1 48000 Dry Booth FET 6.17716 optical 2.04393 peak 0.222541
+1 96000 After Hours FET 9.19139 optical 4.15409 peak 0.144605
+1 96000 Front Row FET 11.1161 optical 0.941891 peak 0.137835
+1 96000 Dry Booth FET 6.17667 optical 2.04391 peak 0.222553
+2 44100 After Hours FET 9.19258 optical 4.15426 peak 0.143654
+2 44100 Front Row FET 11.1171 optical 0.941696 peak 0.137793
+2 44100 Dry Booth FET 6.17722 optical 2.04394 peak 0.222539
+2 48000 After Hours FET 9.19238 optical 4.15422 peak 0.14366
+2 48000 Front Row FET 11.1169 optical 0.941731 peak 0.137799
+2 48000 Dry Booth FET 6.17716 optical 2.04393 peak 0.222541
+2 96000 After Hours FET 9.19139 optical 4.15409 peak 0.144605
+2 96000 Front Row FET 11.1161 optical 0.941891 peak 0.137835
+2 96000 Dry Booth FET 6.17667 optical 2.04391 peak 0.222553
+profile 0 Hz 175 dB 0.796269
+profile 0 Hz 480 dB 0.202682
+profile 0 Hz 3100 dB 1.31651
+profile 0 Hz 12000 dB 1.55289
+profile 1 Hz 175 dB 2.41231
+profile 1 Hz 480 dB -0.882556
+profile 1 Hz 3100 dB -0.0482584
+profile 1 Hz 12000 dB -1.44917
+profile 2 Hz 175 dB -0.768485
+profile 2 Hz 480 dB -0.661027
+profile 2 Hz 3100 dB 0.869533
+profile 2 Hz 12000 dB 2.22086
