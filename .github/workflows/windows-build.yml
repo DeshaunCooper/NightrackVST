@@ -1,1 +1,25 @@
+name: NightRack Windows Build
 
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Inno Setup
+        run: choco install innosetup -y
+
+      - name: Build Windows Installer
+        shell: cmd
+        run: Build-Windows.cmd
+
+      - name: Upload Windows Installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: NightRack-Windows-Installer
+          path: dist/*.exe
+          if-no-files-found: error
