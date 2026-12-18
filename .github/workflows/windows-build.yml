@@ -14,11 +14,12 @@ jobs:
 
       - name: Build Windows Installer
         shell: cmd
-        run: Build-Windows.cmd
+        working-directory: NightRack
+        run: call Build-Windows.cmd
 
       - name: Upload Installer
         uses: actions/upload-artifact@v4
         with:
           name: NightRack-Windows-Installer
-          path: dist/*.exe
+          path: NightRack/dist/*.exe
           if-no-files-found: error
