@@ -1,7 +1,6 @@
 name: NightRack Windows Build
 
-on:
-  workflow_dispatch:
+on: [push, workflow_dispatch]
 
 jobs:
   build:
@@ -17,7 +16,7 @@ jobs:
         shell: cmd
         run: Build-Windows.cmd
 
-      - name: Upload Windows Installer
+      - name: Upload Installer
         uses: actions/upload-artifact@v4
         with:
           name: NightRack-Windows-Installer
